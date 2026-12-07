@@ -27,9 +27,9 @@ jobs:
           persist-credentials: false
 
       - name: Install aqua tools
-        uses: aquaproj/aqua-installer@82d0e83878a8657c4a6f2ff1755d3bfbfc67f329 # v4.1.0
+        uses: aquaproj/aqua-installer@b8be739961814ee66b9e0d505f4d5de0d2eff047 # v4.1.2
         with:
-          aqua_version: v2.64.0
+          aqua_version: v2.66.1
 
       - parallel:
           - name: Check action pinning
